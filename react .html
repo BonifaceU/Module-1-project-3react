@@ -1,0 +1,68 @@
+Here's a step-by-step guide for your mini project assessment to set up a basic React app and render a "Hello World" message.
+
+### Step 1: Setting Up the React App
+
+#### Using Vite
+1. **Open your terminal** and run the following command to create a new Vite project:
+   ```bash
+   npm create vite@latest my-react-app --template react
+   ```
+2. **Navigate to the project directory**:
+   ```bash
+   cd my-react-app
+   ```
+3. **Install the dependencies**:
+   ```bash
+   npm install
+   ```
+
+#### Using Create React App (CRA)
+1. **Open your terminal** and run the following command:
+   ```bash
+   npx create-react-app my-react-app
+   ```
+2. **Navigate to the project directory**:
+   ```bash
+   cd my-react-app
+   ```
+
+### Step 2: Rendering "Hello World"
+
+1. **Open the project in your preferred code editor**.
+2. **Locate the main component file** (usually `src/App.jsx` or `src/App.js`).
+3. **Modify the `App` component** to display "Hello World":
+
+   ```jsx
+   // src/App.jsx (or App.js)
+   import React from 'react';
+
+   function App() {
+     return (
+       <div>
+         <h1>Hello World</h1>
+       </div>
+     );
+   }
+
+   export default App;
+   ```
+
+### Step 3: Running the Project
+
+1. **In your terminal**, run the following command to start the development server:
+   ```bash
+   npm run dev  // for Vite
+   ```
+   or
+   ```bash
+   npm start  // for CRA
+   ```
+2. **Open your web browser** and navigate to `http://localhost:3000` (or `http://localhost:5173` for Vite) to see the "Hello World" message displayed.
+
+### Requirements Checklist
+- **React 18+**: Ensure you have React 18 or later by checking your `package.json`.
+- **No errors**: Make sure the terminal shows no errors during the setup or when running the app.
+- **Semantic HTML**: The "Hello World" message is wrapped in an `<h1>` tag for proper semantics.
+
+### Final Note
+Once you've completed these steps, you should have a functioning React application displaying "Hello World". Good luck with your assessment!
